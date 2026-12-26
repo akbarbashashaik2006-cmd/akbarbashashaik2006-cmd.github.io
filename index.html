@@ -402,12 +402,12 @@
               <h3 class="project__title">Autonomous Medical Imaging Diagnosis &amp; Clinical Decision Agent</h3>
               <p class="project__lede">A multi-agent clinical decision-support system that detects pneumonia in chest X-rays, localizes lesions, explains its prediction, and recommends next diagnostic steps.</p>
               <ul class="project__points">
-                <li>DenseNet121 classification + YOLOv8 lesion localization</li>
-                <li>Grad-CAM overlays make predictions clinically interpretable</li>
-                <li>LangGraph orchestrates imaging, reporting and clinical-reasoning agents, with RAG context from Ollama and ChromaDB</li>
+                <li>ConvNeXt-Tiny classification + Faster R-CNN lesion localization</li>
+                <li>Grad-CAM heat-maps show where the model looked</li>
+                <li>A custom coordinator runs the evidence, diagnosis, verifier and report agents, using guideline search with FAISS and a local Ollama model</li>
               </ul>
-              <ul class="chips"><li>Python</li><li>DenseNet121</li><li>YOLOv8</li><li>Grad-CAM</li><li>LangGraph</li><li>Ollama</li><li>ChromaDB</li><li>Streamlit</li><li>RSNA Dataset</li></ul>
-              <!-- hidden until the code is ready: <a class="project__link" href="https://github.com/akbarbashashaik2006-cmd/medical-imaging-diagnosis-"target="_blank" rel="noopener">View on GitHub ↗</a> -->
+              <ul class="chips"><li>Python</li><li>PyTorch</li><li>ConvNeXt-Tiny</li><li>Faster R-CNN</li><li>Grad-CAM</li><li>FAISS</li><li>Ollama</li><li>FastAPI</li><li>RSNA Dataset</li></ul>
+              <a class="project__link" href="https://github.com/akbarbashashaik2006-cmd/medical-imaging-diagnosis-" target="_blank" rel="noopener">View on GitHub ↗</a>
             </div>
             <div class="project__visual viz viz--xray" aria-hidden="true">
               <svg viewBox="0 0 480 400" class="viz__svg">
@@ -429,13 +429,13 @@
                 <ellipse class="viz__heat" cx="318" cy="262" rx="70" ry="58" fill="url(#heat)"/>
                 <rect class="viz__box" x="262" y="208" width="112" height="104" fill="none" stroke="#00E5FF" stroke-width="2" stroke-dasharray="6 5"/>
                 <rect x="262" y="188" width="116" height="20" fill="#00E5FF"/>
-                <text x="268" y="202" font-family="JetBrains Mono, monospace" font-size="11" fill="#03050A">YOLOv8 · LESION</text>
+                <text x="268" y="202" font-family="JetBrains Mono, monospace" font-size="11" fill="#03050A">R-CNN · LESION</text>
                 <text x="20" y="30" font-family="JetBrains Mono, monospace" font-size="11" fill="#8A9BB4">RSNA · CHEST PA</text>
                 <text x="20" y="384" font-family="JetBrains Mono, monospace" font-size="11" fill="#8A9BB4">GRAD-CAM ATTENTION</text>
                 <rect x="170" y="375" width="120" height="8" rx="4" fill="url(#heatbar)"/>
                 <linearGradient id="heatbar"><stop offset="0" stop-color="#0C1730"/><stop offset=".5" stop-color="#2F7BFF"/><stop offset="1" stop-color="#00E5FF"/></linearGradient>
               </svg>
-              <div class="viz__agents mono"><span>Imaging</span><i>→</i><span>Report</span><i>→</i><span>Reasoning</span></div>
+              <div class="viz__agents mono"><span>Imaging</span><i>→</i><span>Reasoning</span><i>→</i><span>Report</span></div>
             </div>
           </div>
         </article>
