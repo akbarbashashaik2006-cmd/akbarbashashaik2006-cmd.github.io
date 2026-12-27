@@ -32,6 +32,7 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.20/dist/lenis.css">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="demos/demos.css">
 
   <script>
     document.documentElement.classList.add('js');
@@ -407,9 +408,13 @@
                 <li>A custom coordinator runs the evidence, diagnosis, verifier and report agents, using guideline search with FAISS and a local Ollama model</li>
               </ul>
               <ul class="chips"><li>Python</li><li>PyTorch</li><li>ConvNeXt-Tiny</li><li>Faster R-CNN</li><li>Grad-CAM</li><li>FAISS</li><li>Ollama</li><li>FastAPI</li><li>RSNA Dataset</li></ul>
-              <a class="project__link" href="https://github.com/akbarbashashaik2006-cmd/medical-imaging-diagnosis-" target="_blank" rel="noopener">View on GitHub ↗</a>
+              <div class="project__links">
+                <button type="button" class="demo-btn" data-demo="medical" aria-label="Watch the Medical Imaging demo video, 1:20"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5Z"/></svg>Watch demo · 1:20</button>
+                <a class="project__link" href="https://github.com/akbarbashashaik2006-cmd/medical-imaging-diagnosis-" target="_blank" rel="noopener">View on GitHub ↗</a>
+              </div>
             </div>
             <div class="project__visual viz viz--xray" aria-hidden="true">
+              <span class="demo-play" data-demo="medical"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5Z"/></svg></span>
               <svg viewBox="0 0 480 400" class="viz__svg">
                 <defs>
                   <radialGradient id="lungL" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#8A9BB4" stop-opacity=".22"/><stop offset="1" stop-color="#8A9BB4" stop-opacity="0"/></radialGradient>
@@ -453,9 +458,13 @@
                 <li>Local LLM via Ollama, integrated with the GitHub REST API</li>
               </ul>
               <ul class="chips"><li>Python</li><li>Flask</li><li>Ollama</li><li>ChromaDB</li><li>LlamaIndex</li><li>GitHub API</li></ul>
-              <a class="project__link" href="https://github.com/akbarbashashaik2006-cmd/code-review-copilot" target="_blank" rel="noopener">View on GitHub ↗</a>
+              <div class="project__links">
+                <button type="button" class="demo-btn" data-demo="copilot" aria-label="Watch the Code Review Copilot demo video, 1:17"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5Z"/></svg>Watch demo · 1:17</button>
+                <a class="project__link" href="https://github.com/akbarbashashaik2006-cmd/code-review-copilot" target="_blank" rel="noopener">View on GitHub ↗</a>
+              </div>
             </div>
             <div class="project__visual viz viz--code" aria-hidden="true">
+              <span class="demo-play" data-demo="copilot"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5Z"/></svg></span>
               <div class="code">
                 <div class="code__bar mono"><i></i><i></i><i></i><span>pull/42 · review.py</span></div>
                 <div class="code__body mono">
@@ -489,9 +498,13 @@
                 <li>Ranks likely root causes with evidence and suggests fixes, not just a label</li>
               </ul>
               <ul class="chips"><li>Python</li><li>PyTorch</li><li>PatchCore</li><li>CLIP</li><li>LangGraph</li><li>FAISS</li><li>FastAPI</li></ul>
-              <a class="project__link" href="https://github.com/akbarbashashaik2006-cmd/anomaly-vision-rca" target="_blank" rel="noopener">View on GitHub ↗</a>
+              <div class="project__links">
+                <button type="button" class="demo-btn" data-demo="anomaly" aria-label="Watch the Anomaly Detection demo video, 1:15"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5Z"/></svg>Watch demo · 1:15</button>
+                <a class="project__link" href="https://github.com/akbarbashashaik2006-cmd/anomaly-vision-rca" target="_blank" rel="noopener">View on GitHub ↗</a>
+              </div>
             </div>
             <div class="project__visual viz viz--anomaly" aria-hidden="true">
+              <span class="demo-play" data-demo="anomaly"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5Z"/></svg></span>
               <div class="tiles">
                 <i></i><i></i><i></i><i></i><i></i><i></i><i class="is-flag"><b class="mono">anomaly</b></i><i></i><i></i><i></i><i></i><i></i>
               </div>
@@ -516,9 +529,13 @@
                 <li>SQLite-backed profiles adapt recommendations to personal dietary restrictions</li>
               </ul>
               <ul class="chips"><li>Python</li><li>OCR</li><li>Ollama</li><li>ChromaDB</li><li>SQLite</li><li>Streamlit</li></ul>
-              <a class="project__link" href="https://github.com/akbarbashashaik2006-cmd/food-label-detective-agent" target="_blank" rel="noopener">View on GitHub ↗</a>
+              <div class="project__links">
+                <button type="button" class="demo-btn" data-demo="food" aria-label="Watch the Food Label Detective demo video, 1:04"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5Z"/></svg>Watch demo · 1:04</button>
+                <a class="project__link" href="https://github.com/akbarbashashaik2006-cmd/food-label-detective-agent" target="_blank" rel="noopener">View on GitHub ↗</a>
+              </div>
             </div>
             <div class="project__visual viz viz--label" aria-hidden="true">
+              <span class="demo-play" data-demo="food"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5Z"/></svg></span>
               <div class="label-card">
                 <p class="label-card__title">Ingredients</p>
                 <p class="label-card__text">Refined wheat flour, <mark>sugar</mark>, <mark>palm oil</mark>, milk solids, iodised salt, raising agents, <mark>flavour enhancer (INS 627)</mark>, emulsifier (INS 322).</p>
@@ -645,6 +662,18 @@
       </div>
     </div>
   </footer>
+
+  <dialog id="demo-dialog" class="demo-dialog" data-lenis-prevent aria-labelledby="demo-title">
+    <button type="button" class="demo-dialog__close" aria-label="Close the video"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <video controls playsinline preload="metadata"></video>
+    <div class="demo-dialog__body">
+      <h2 id="demo-title" class="demo-dialog__title"></h2>
+      <p class="demo-dialog__text"></p>
+      <ul class="demo-dialog__facts"></ul>
+      <p class="demo-dialog__foot"><a class="demo-dialog__repo" href="https://github.com/akbarbashashaik2006-cmd" target="_blank" rel="noopener">See the code on GitHub ↗</a><span class="demo-dialog__note"></span></p>
+    </div>
+  </dialog>
+  <script src="demos/demos.js" defer></script>
 
   <div class="toast mono" role="status" aria-live="polite"></div>
 
